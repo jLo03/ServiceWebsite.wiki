@@ -2,7 +2,7 @@
 
 Welcome to my website blog, where I will record all the major events that happened in regards to the development of my website. Today, my teacher introduced Github wiki to us, and told us to keep a journal of our website's development process. This marks the official start the creation of our website. Here is a test image:
 
-![a](https://ibb.co/JHJFHRj)
+![https://ibb.co/JHJFHRj](https://ibb.co/JHJFHRj)
 
 # Next Steps
 
