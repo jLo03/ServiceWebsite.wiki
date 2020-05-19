@@ -2,7 +2,7 @@
 
 I've started making some test programs using cheerio.js and node.js. This code wouldn't work without the necessary libraires.
 
-js="
+'''js=
 const request = require("request");
 const cheerio = require("cheerio");
 const fs = require("fs");
@@ -41,4 +41,6 @@ const createJson = posts => {
   fs.writeFileSync("posts.json", JSON.stringify(posts));
   console.log("Success!");
 };
-"
+'''
+
+I am starting to get the hang of web scraping using Cheerio.js and Node.js
