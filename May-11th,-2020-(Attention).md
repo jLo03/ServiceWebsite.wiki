@@ -1,6 +1,6 @@
 # Current Status
 
-I have just finished my web-scraping research, and think I might have a easier time if I use node.js to help me program my website (See below)
+I have just finished my web-scraping research, and think I might have a easier time if I use node.js to help me program my website.
 
 # Next Steps
 
